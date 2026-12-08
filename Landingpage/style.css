@@ -1,0 +1,634 @@
+
+/* ========================================
+   TEA TRAFFIC - LANDING PAGE
+   Theme: Black, Gold, Orange and White
+======================================== */
+
+
+/* ========================================
+   1. GENERAL STYLING
+======================================== */
+
+:root {
+    --gold: #ffb000;
+    --orange: #ff7900;
+    --black: #0b0b0b;
+    --dark: #181818;
+    --white: #ffffff;
+    --light: #eeeeee;
+    --gray: #cccccc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   2. NAVIGATION BAR
+======================================== */
+
+header {
+    width: 100%;
+    background-color: #080808;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--gold);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+
+/* ========================================
+   3. HERO SECTION
+======================================== */
+
+.hero {
+    min-height: 550px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 80px 8%;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.78),
+            rgba(0, 0, 0, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    border-bottom: 3px solid var(--gold);
+}
+
+.hero-content {
+    max-width: 850px;
+    width: 100%;
+}
+
+.tagline {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+    color: var(--orange);
+    font-size: 32px;
+    margin: 15px 0 20px;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: var(--light);
+    margin-bottom: 30px;
+}
+
+
+/* ========================================
+   4. COMMON BUTTON
+======================================== */
+
+.btn {
+    display: inline-block;
+
+    background-color: var(--orange);
+    color: var(--white);
+
+    padding: 13px 30px;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--gold);
+    color: #111111;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   5. COMMON SECTION HEADING
+======================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    font-size: 16px;
+    color: var(--gray);
+}
+
+
+/* ========================================
+   6. ABOUT SECTION
+======================================== */
+
+.about {
+    padding: 80px 8%;
+    background-color: #111111;
+}
+
+.about-content {
+    max-width: 850px;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    color: var(--orange);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 16px;
+    margin-bottom: 18px;
+    color: #dddddd;
+}
+
+
+/* ========================================
+   7. MENU SECTION
+======================================== */
+
+.menu {
+    padding: 80px 8%;
+    background-color: #181818;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: #242424;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    border: 1px solid #444444;
+
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--gold);
+
+    box-shadow: 0 8px 25px rgba(255, 176, 0, 0.15);
+}
+
+.menu-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.menu-card p {
+    color: var(--gray);
+    font-size: 15px;
+}
+
+
+/* ========================================
+   8. SPECIAL OFFERS SECTION
+======================================== */
+
+.offers {
+    padding: 80px 8%;
+    background-color: #0b0b0b;
+}
+
+.offer-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.offer-card {
+    background: linear-gradient(
+        135deg,
+        #252525,
+        #111111
+    );
+
+    border: 2px solid var(--gold);
+
+    border-radius: 15px;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    transition: 0.3s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 25px rgba(255, 176, 0, 0.15);
+}
+
+.offer-label {
+    display: inline-block;
+
+    background-color: var(--orange);
+
+    color: var(--white);
+
+    padding: 5px 15px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+.offer-card h3 {
+    font-size: 25px;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.offer-card p {
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+.offer-card h2 {
+    color: var(--gold);
+    font-size: 55px;
+    font-weight: 900;
+}
+
+
+/* ========================================
+   9. CONTACT SECTION
+======================================== */
+
+.contact {
+    padding: 80px 8%;
+
+    text-align: center;
+
+    background-color: #181818;
+}
+
+.contact-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+    max-width: 850px;
+
+    margin: 0 auto 35px;
+}
+
+.contact-card {
+    background-color: #242424;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    border: 1px solid #444444;
+
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    border-color: var(--gold);
+}
+
+.contact-card h3 {
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #dddddd;
+    margin-bottom: 10px;
+}
+
+.contact-card a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    color: var(--gold);
+}
+
+
+/* ========================================
+   10. FOOTER SECTION
+======================================== */
+
+footer {
+    background-color: #050505;
+
+    color: var(--white);
+
+    text-align: center;
+
+    padding: 40px 8%;
+
+    border-top: 3px solid var(--gold);
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+footer h2 span {
+    color: var(--gold);
+}
+
+footer h3 {
+    color: var(--orange);
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: var(--gold);
+
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--white);
+}
+
+.footer-address {
+    color: var(--gray);
+}
+
+.copyright {
+    border-top: 1px solid #444444;
+
+    padding-top: 20px;
+
+    margin-top: 20px;
+}
+
+
+/* ========================================
+   11. TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+}
+
+
+/* ========================================
+   12. MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .offer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* ========================================
+   13. SMALL MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 55px 5%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+        letter-spacing: 1px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .about,
+    .menu,
+    .offers,
+    .contact {
+        padding: 55px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .offer-card {
+        padding: 30px 15px;
+    }
+
+    .offer-card h2 {
+        font-size: 45px;
+    }
+
+    .contact-card {
+        padding: 25px 15px;
+    }
+
+    .social-links a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+}
